@@ -103,6 +103,7 @@ Commercial and open APIs specifically designed for retrieving case law, statutes
 - [Bundestag Open Data](https://www.bundestag.de/services/opendata) - **[🇩🇪 Germany]** Plenary protocols and Drucksachen since 1949 as XML/JSON; legislative-process tracking via the DIP API.
 - [Regulations.gov API](https://open.gsa.gov/api/regulationsgov/) / [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1) - **[🇺🇸 US]** GSA REST APIs for federal rules, dockets, and public comments; complementary daily Federal Register API.
 - [OpenCaseLaw API](https://opencaselaw.ch) - **[🇨🇭 Switzerland]** REST API (no account or API key) covering ~991K Swiss court decisions since 1875 and 21K+ federal and cantonal laws, with a resolved citation graph and bulk download; decision data is CC0.
+- [US State LLC & C-Corp Fees API (LLCformation.cc)](https://llcformation.cc/api/v1/states) - **[🇺🇸 US]** Free zero-auth JSON API, Remote MCP server (`/api/mcp`), and CC BY 4.0 open dataset covering verified 2027 Secretary of State LLC/C-corp filing fees and annual franchise taxes across all 50 US states + DC (archived on CERN Zenodo DOI `10.5281/zenodo.24851629`).
 
 ---
 
